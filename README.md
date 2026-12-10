@@ -4,6 +4,6 @@ Marvis 破甲、workbuddy破甲、Devin 破甲、Qoder 破甲、智能体破甲�
 
 ## 下载地址
 
-QQ群：127348657
+QQ群：231455898
 
-点击链接加入群聊【甲破5群】：https://qm.qq.com/q/GCUlF1UT62
+点击链接加入群聊【甲破群】：https://qm.qq.com/q/h1FawyCFr2
